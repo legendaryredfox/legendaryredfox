@@ -2,13 +2,13 @@
 
 I'm a hobbyist developer with a soft spot for **game development tools** — the kind of stuff that makes building games a little less painful and a lot more fun.
 
-Most of what you'll find here lives at the intersection of game dev and tooling: editors, scripts, plugins, helpers, and the occasional experiment that got out of hand.
+Most of what you'll find here lives at the intersection of game dev and tooling: LÖVE2D libraries, raylib bindings, editors, scripts, and the occasional experiment that got out of hand.
 
 ---
 
 ## What I work on
 
-- **Game dev tools** — utilities, plugins, and pipelines built around Godot and general game workflows
+- **LÖVE2D & raylib tooling** — bindings, UI systems, and animation libraries for the Lua game-dev ecosystem
 - **Scripting & automation** — Lua scripts and small tools that scratch a personal itch
 - **Low-level bits** — occasional C/C++ when the problem calls for it
 
@@ -16,11 +16,24 @@ Most of what you'll find here lives at the intersection of game dev and tooling:
 
 ## Tech I reach for
 
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godot-engine&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat&logo=godot-engine&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white)
+![LÖVE2D](https://img.shields.io/badge/L%C3%96VE2D-E64998?style=flat)
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+---
+
+## 🔭 Featured Projects
+
+### [raylib-lua-bindings](https://github.com/legendaryredfox/raylib-lua-bindings) ⭐ 15
+Lua bindings for raylib, paired with a [VSCode extension](https://github.com/legendaryredfox/raylib-lua-bindings-vscode) for autocomplete.
+
+### [foxloves](https://github.com/legendaryredfox/foxloves)
+A simple, vibe-coded UI system for LÖVE2D games — see the companion [design system manual](https://github.com/romulofer/foxloves_manual).
+
+### [desAnim8](https://github.com/legendaryredfox/desAnim8)
+An animation library for LÖVE games targeting the PSP platform.
 
 ---
 
